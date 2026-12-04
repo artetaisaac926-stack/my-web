@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=devices-width, intial-scale=1.0">
+    <title>Dunamis Waste Management</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f4;
+            color: #333;
+        }
+
+        h1 {
+            color: white;
+            background-color: #087a3e;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #087a3e;
+            margin-left: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        ul {
+            margin: 20px;
+            line-height: 2;
+        }
+
+        button {
+            background-color: #087a3e;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #034d27;
+        }
+
+        /* Header */
+        header {
+            background-color: #075e28;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /*Navigation bar */
+        nav {
+            background-color: #033d1b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        /* Home section */
+        #home {
+            background-color: #dcefdc;
+            padding: 80px 30px;
+            text-align: center;
+        }
+
+        /* About section */
+        #about,
+        #services,
+        #contact {
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* Headings */
+        h2 {
+            color: #075e28;
+        }
+
+        /* Buttons */
+        button {
+            background-color: #075e28;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #033d1b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Service process */
+        #process {
+            background-color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .process-box {
+            background-color: #e6f4e8;
+            padding: 20px;
+            margin: 15px;
+            \
+ border-radius: 10px;
+        }
+
+        .process-box h3 {
+            color: darkgreen;
+        }
+
+        .process-box p {
+            font-size: 16px;
+        }
+
+        #services ul {
+            display: inline-block;
+            text-align: left;
+            padding-left: 25;
+
+            #services li {
+                margin: 15px;
+                font-size: 18px;
+            }
+        }
+
+        #contact {
+            background-color: e6f4e8;
+            padding: 50px;
+        }
+
+        #contact p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        nav {
+            background-color: #033d1b;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a: :hover {
+            color: #a8e6a3
+        }
+
+        .hero {
+            background:
+                linear-gradient(rgba(0, 60, 20, 0.65), rgba(0, 60, 20, 0.65)),
+                url("images/trunk.jpg"): background-size: cover;
+            background-position:
+                center;
+            background-repeat:
+                no-repeat;
+            min-height: 450px display: flex align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+        }
+
+        /* SERVICES SECTION */
+        #services {
+            padding: 60px 30px;
+            text-align: center;
+            background-color: #e6f4e8;
+        }
+
+        #services h2 {
+            color: #075e28;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px;
+            rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .service-card:hover {
+            transform:
+                translateY(-8px);
+            transition: 0.3s;
+        }
+
+        /* CUSTOMER REGISTRATION */
+        #registration {
+            padding: 50px 20px;
+            background-color: #e6f4e8;
+            text-align: center;
+        }
+
+        #registration h2 {
+            color: #075e28;
+            font-size: 30px;
+        }
+
+        .registration-form {
+            max-width: 550px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            text-align: left;
+        }
+
+        .registration-form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #075e28;
+        }
+
+        .registration-form input,
+        .registration-form select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        .registration-form button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #087a35;
+            color: white;
+            border-radius: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .registration-form button:hover {
+            background-color: #034d20;
+        }
+    </style>
+</head>
+
+<body>
+    <!- - Navigation bar -->
+        <header>
+            <div class="logo-container">
+                <img src="./images/logo.jpg.jpg" alt"Dunamis Logo" class="logo">
+                <h1>Dunamis WASTE MANAGEMENT</h1>
+            </div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about" About Us</a>
+                    <a href="#services" Our Services</a>
+                        <a href="#process">How It Works</a>
+                        <a href="#contact">Contact Us</a>
+            </nav>
+        </header>
+        <!- - Home section - ->
+            <section id="home" class="hero">
+                <img src="./images/trunk.jpg.jpg" alt="Dunamis Waste Collection truck" class="truck">
+                <div class="hero-content">
+                    <h2>Enjoying a waste free environment</h2>
+                    <p>Welcome to Dunamis Waste Management.<br> We provide reliable waste collection and disposal
+                        services to households, businesses and institutions.</p>
+                    <a href="#contact" </a>
+                </div>
+            </section>
+            <!-- About section -->
+            <h2>ABOUT US</h2>
+            <p>Dunamis Waste Management is committed to provide reliable waste collection services and promoting a clean
+                and healthy environment.</p>
+            <!-- OUR SERVICES -->
+            <section id="services">
+                <h2>OUR SERVICES</h2>
+                <P>
+                    We provide reliable waste management solutions for a cleaner environment.</P>
+                <div class="Services-container">
+                    <div class="services-card">
+                        <h3>Household Waste Collection</h3>
+                        <p>Reliable weekly rubbish collection for homes.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3>Commercial Waste Collection</h3>
+                        <p>Waste collection services for businesses.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3>Institutional Waste Collection</h3>
+                        <p>Waste management for schools and institutions.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3>Waste Disposal</h3>
+                        <p>Responsible waste disposal services.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3>Environmental cleaning</h3>
+                        <p>Keeping our communities clean and healthy.</p>
+                    </div>
+                </div>
+            </section>
+            <!-- How our service works -->
+            <section id="process">
+                <h2>HOW OUR SERVICE WORKS</h2>
+                <div class="process-box">
+                    <h3>1. Customers registration</h3>
+                    <p>Customer register for our waste collection services.</p>
+                </div>
+                <div class="process-box">
+                    <h3>2. Monthly Payments</h3>
+                    <p>Customer pay for waste collection services monthly.</p>
+                </div>
+                <div class="process-box">
+                    <h3>3.Weekly Collection</h3>
+                    <p>Our team collects waste from Customers every week according to the collection schedule.</p>
+                </div>
+                <div class="process-box">
+                    <h3>4. Clean Environment</h3>
+                    <p>We work together with our customers to maintain a clean and healthy environment.</p>
+                </div>
+            </section>
+            <!-- Services section -->
+            <section id="services">
+                <h2>OUR SERVICES</h2>
+                <ul>
+                    <li>Household Waste Collection</li>
+                    <li>Commercial Waste Collection</li>
+                    <li>Institutional Waste Collection</li>
+                    <li>Waste Disposal</li>
+                    <li>Environment Cleaning</li>
+                </ul>
+            </section>
+            <!-- CUSTOMER REGISTRATION -->
+            <section id="registration">
+                <h2>CUSTOMER REGISTRATION</h2>
+                <P>Register with Dunamis Waste Management for reliable waste collection services.</P>
+                <form class="registration-form">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                    <label>Telephone Number</label>
+                    <input type="tel" placeholder="Enter your phone number" required>
+                    <label>Email Address </label>
+                    <input type="email" placeholder="Enter your email">
+                    <label>Physical Address</label>
+                    <input type="text" placeholder="Enter your location" required>
+                    <label>Customer Category</label>
+                    <select required>
+                        <option value="">Select category</option>
+                        <option>Household</option>
+                        <option>Commercial</option>
+                        <option>Institution</option>
+                    </select>
+                    <!-- CUSTOMER LOGIN SECTION -->
+                    <section id="login">
+                        <h2>CUSTOMER LOGIN</h2>
+                        <p>Welcome back to Dunamis Waste Management.</p>
+                        <form class="login-form">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Enter your email" required>
+                            <label>Passward</label>
+                            <input type="password" placeholder="Enter your password" required>
+                            <button type="submit">
+                                LOGIN</button>
+                            <p class="register-link">
+                                Donot have an account?
+                                <a href="#registration">Register here</a>
+                            </p>
+                        </form>
+                    </section>
+                    <label>Type of Waste</label>
+                    <select required>
+                        <option value="">Select waste type</option>
+                        <option>Household Waste</option>
+                        <option>Commercial Waste</option>
+                        <option>Organic Waste</option>
+                        <option>General Waste</option>
+                    </Select>
+                    <label>Collection Frequency</label>
+                    <select required>
+                        <option value="">Select Frequency</option>
+                        <option>Weekly</option>
+                        <option>Twice a Week</option>
+                        <option>Monthly</option>
+                    </select>
+                    <button type="submit">REGISTER NOW
+                    </button>
+                </form>
+            </section>
+            <!-- CUSTOMER DASHBOARD -->
+            <section id="dashboard">
+                <h2>CUSTOMER DASHBOARD</h2>
+                <h3>Welcome, Valued Customer!</h3>
+                <p>Manage your waste collection services here.</p>
+                <div class="dashboard-container">
+                    <h3>My Services</h3>
+                    <p>Household Waste Collection</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Collection schedule</h3>
+                    <p>Monday to Saturday</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Payment Status</h3>
+                    <p class="paid">PAID</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Monthly fee</h3>
+                    <p>UGX 30,000 Once a week</p>
+                </div>
+                </div>
+                <h3>MY COLLECTION HISTORY</h3>
+                <table>
+                    <tr>
+                        <th>Date</th>
+                        <th>Services</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>19 November 2026</td>
+                        <td>Waste Collection</td>
+                        <td>Collection</td>
+                    </tr>
+                    <tr>
+                        <td> 23 November 2026</td>
+                        <td>Waste Collection</td>
+                        <td>Collection</td>
+                    </tr>
+                    <tr>
+                        <td>24 November 2026</td>
+                        <td>Waste Collection</td>
+                        <td>Collection</td>
+                    </tr>
+                </table>
+            </section>
+            <! -- Contact section -->
+                <section id="contact">
+                    <h2>CONTACT US</h2>
+                    <p>Contact Dunamis for reliable waste collection services.</p>
+                    <p>+256705489627<br>+256785668960</p>
+                    <p>Email:dunamis@gmail.com</p>
+                </section>
+                <!--footer -->
+                <footer>
+                    TOMUSANGE MOSES MORIS BAIT/26W/U/A0493
+                    <p>Copyright c 2026 Dunamis Waste Management.<br> All Rights Reserved.</p>
+                </footer>
+</body>
+
+</html>
